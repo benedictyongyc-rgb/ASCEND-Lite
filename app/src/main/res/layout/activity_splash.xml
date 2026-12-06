@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#060B14">
+
+    <ImageView
+        android:id="@+id/iv_splash_logo"
+        android:layout_width="200dp"
+        android:layout_height="200dp"
+        android:layout_centerInParent="true"
+        android:contentDescription="@string/imgSplashLogo"
+        android:src="@drawable/ascendlite_icon2" />
+
+    <ImageView
+        android:id="@+id/imgPanelBg"
+        android:layout_width="206dp"
+        android:layout_height="204dp"
+        android:layout_alignTop="@id/iv_splash_logo"
+        android:layout_alignBottom="@id/iv_splash_logo"
+        android:layout_centerHorizontal="true"
+        android:layout_marginBottom="-2dp"
+        android:adjustViewBounds="true"
+        android:alpha="0.2"
+        android:contentDescription="@string/imgPanelBg"
+        android:scaleType="center"
+        android:visibility="visible"
+        android:src="@drawable/cyan_glowing_panel" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/iv_splash_logo"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="24dp"
+        android:fontFamily="monospace"
+        android:letterSpacing="0.2"
+        android:text="@string/txtSplashTitle"
+        android:textColor="#00D2FF"
+        android:textSize="24sp"
+        android:textStyle="bold" />
+
+</RelativeLayout>

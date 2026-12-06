@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/system_box_border_wide"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <TextView
+        android:id="@+id/txt_create_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/txtCreateNewQuests"
+        android:textColor="#00D2FF"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginBottom="24dp"/>
+
+    <EditText
+        android:id="@+id/et_search_training"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="@string/txtSearch"
+        android:textColor="#FFFFFF"
+        android:textColorHint="#444444"
+        android:backgroundTint="#00D2FF"
+        android:layout_marginBottom="16dp"
+        android:drawableStart="@android:drawable/ic_menu_search"
+        tools:ignore="Autofill,TextFields,VisualLintTextFieldSize" />
+
+    <EditText
+        android:id="@+id/et_quest_name"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="16dp"
+        android:autofillHints=""
+        android:backgroundTint="#00D2FF"
+        android:hint="Quest Name (e.g. Pushups)"
+        android:textColor="#FFFFFF"
+        android:textColorHint="#444444"
+        tools:ignore="HardcodedText,TextContrastCheck,TextFields,TouchTargetSizeCheck,VisualLintTextFieldSize" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:autofillHints=""
+        android:orientation="horizontal"
+        android:layout_marginBottom="16dp">
+
+        <EditText
+            android:id="@+id/et_quest_reps"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:backgroundTint="#00D2FF"
+            android:hint="@string/etRepsQuest"
+            android:inputType="number"
+            android:textColor="#FFFFFF"
+            android:textColorHint="#444444"
+            tools:ignore="Autofill,TextContrastCheck,TouchTargetSizeCheck,VisualLintTextFieldSize" />
+
+        <EditText
+            android:id="@+id/et_quest_sets"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="8dp"
+            android:layout_weight="1"
+            android:autofillHints=""
+            android:backgroundTint="#00D2FF"
+            android:hint="@string/etSetsQuest"
+            android:inputType="number"
+            android:textColor="#FFFFFF"
+            android:textColorHint="#444444"
+            tools:ignore="TextContrastCheck,TouchTargetSizeCheck,VisualLintTextFieldSize" />
+
+        <EditText
+            android:id="@+id/et_quest_duration"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="8dp"
+            android:layout_weight="1"
+            android:backgroundTint="#00D2FF"
+            android:hint="@string/txtMin"
+            android:inputType="number"
+            android:textColor="#FFFFFF"
+            android:textColorHint="#444444"
+            tools:ignore="Autofill,TextContrastCheck,TouchTargetSizeCheck,VisualLintTextFieldSize" />
+    </LinearLayout>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/btnDifficulty"
+        android:textColor="#8E8E93"
+        android:textSize="12sp"
+        android:layout_marginBottom="8dp"/>
+
+    <RadioGroup
+        android:id="@+id/rg_difficulty"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginBottom="24dp">
+        <RadioButton android:id="@+id/rb_easy" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="@string/btnEasy" android:textColor="#FFFFFF" android:buttonTint="#00D2FF"
+            tools:ignore="VisualLintButtonSize" />
+        <RadioButton android:id="@+id/rb_medium" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="@string/btnMedium" android:textColor="#FFFFFF" android:buttonTint="#00D2FF" android:checked="true"
+            tools:ignore="VisualLintButtonSize" />
+        <RadioButton android:id="@+id/rb_hard" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="@string/btnHard" android:textColor="#FFFFFF" android:buttonTint="#00D2FF"
+            tools:ignore="VisualLintButtonSize" />
+    </RadioGroup>
+
+    <Button
+        android:id="@+id/btn_schedule_quest"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/btnSchedule"
+        android:backgroundTint="#0B111E"
+        android:textColor="#00D2FF"
+        android:layout_marginBottom="16dp"
+        style="?attr/materialButtonOutlinedStyle"
+        app:strokeColor="#00D2FF"
+        tools:ignore="VisualLintButtonSize" />
+
+    <TextView
+        android:id="@+id/tv_quest_warning"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/txtWarning"
+        android:textColor="#FF453A"
+        android:textSize="11sp"
+        android:gravity="center"
+        android:layout_marginBottom="16dp"
+        android:paddingHorizontal="8dp"/>
+
+    <Button
+        android:id="@+id/btn_create_understood"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="@string/btnUnderstood"
+        android:backgroundTint="#1F2C42"
+        android:textColor="#00D2FF"
+        android:textStyle="bold"
+        tools:ignore="VisualLintButtonSize" />
+
+    <TextView
+        android:id="@+id/tv_hold_timer"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/txtHold3Seconds"
+        android:textColor="#8E8E93"
+        android:textSize="10sp"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="8dp"
+        tools:ignore="SmallSp" />
+
+</LinearLayout>

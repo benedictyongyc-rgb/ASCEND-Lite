@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#060B14"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="TRAINING GLOSSARY"
+        android:textColor="#FFFFFF"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:fontFamily="serif"
+        android:layout_marginBottom="16dp"/>
+
+    <EditText
+        android:id="@+id/et_search_glossary"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:background="@drawable/system_box_border"
+        android:hint="Search exercises..."
+        android:padding="12dp"
+        android:textColor="#FFFFFF"
+        android:textColorHint="#8E8E93"
+        android:layout_marginBottom="16dp"/>
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/glossary_recycler_view"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"/>
+
+</LinearLayout>

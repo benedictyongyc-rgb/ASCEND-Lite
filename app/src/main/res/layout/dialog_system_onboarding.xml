@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#060B14"
+    android:padding="32dp">
+
+    <TextView
+        android:id="@+id/tv_invite_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="100dp"
+        android:text="SYSTEM INVITATION"
+        android:textColor="#00D2FF"
+        android:textSize="24sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/tv_onboarding_message"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/tv_invite_title"
+        android:layout_marginTop="24dp"
+        android:text="You have been selected to participate in the ASCEND Lite program. Do you accept the terms of the system?"
+        android:textColor="#FFFFFF"
+        android:textSize="16sp"
+        android:textAlignment="center" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:layout_marginBottom="60dp"
+        android:orientation="vertical">
+
+        <Button
+            android:id="@+id/btn_accept_system"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="ACCEPT"
+            android:backgroundTint="#00D2FF"
+            android:textColor="#000000"
+            android:layout_marginBottom="16dp" />
+
+        <Button
+            android:id="@+id/btn_decline_system"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="DECLINE"
+            android:backgroundTint="#FF453A" />
+    </LinearLayout>
+</RelativeLayout>
